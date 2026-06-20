@@ -1,0 +1,295 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* google font  */
+@import url('https://fonts.googleapis.com/css2?family=Betania+Patmos&family=Betania+Patmos+In+GDL&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.montserrat-400 {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.montserrat-700 {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+
+/* nav-bar css */
+.container {
+    min-height: 100vh;
+    background-image: url(./background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 0px 50px;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0px;
+    border-bottom: 2px solid #BC8741;
+    margin-bottom: 10px;
+}
+
+.logo {
+    font-weight: 600px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.logo span {
+    color: #BC8741;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    font-weight: 600;
+    color: black;
+}
+
+header nav ul li a:hover {
+    color: #BC8741;
+}
+
+.bi-list {
+    font-size: 30px;
+    color: #BC8741;
+    display: none;
+
+}
+
+/* banner css */
+.banner {
+    background-image: url(./banner.png);
+    height: 200px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.banner h1 {
+    font-size: 60px;
+    color: white;
+}
+
+.banner input:focus {
+    outline: none;
+}
+
+.banner input {
+    border: none;
+    padding: 15px;
+    margin-top: 10px;
+    width: 400px;
+    border-radius: 50px;
+}
+
+.banner-box {
+    text-align: center;
+}
+
+/* icon css  */
+.input-container {
+    position: relative;
+
+}
+
+.input-container i {
+    right: 16%;
+    top: 45%;
+    position: absolute;
+    cursor: pointer;
+}
+
+
+
+
+/* product section left side css */
+.product-section {
+    margin-top: 20px;
+    display: flex;
+
+}
+
+.product-section .left-side {
+    width: 300px;
+    
+}
+
+.product-section ul li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.product-section ul li a {
+    background-color: #BC8741;
+    text-decoration: none;
+    color: white;
+    display: block;
+    padding: 10px 15px;
+    border-radius: 50px;
+    text-align: center;
+}
+
+.product-section ul li a:hover {
+    background-color: white;
+    color: #BC8741;
+}
+
+/* product section right side css */
+
+.right-side {
+    padding: 0px 30px;
+    display: flex;
+    justify-content: space-between;
+    /* background-color: red; */
+    flex-wrap: wrap;
+    /* width: calc(100% - 300px); */
+}
+
+.right-side .box {
+
+    width: 22%;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.right-side .box .img-container {
+    height: 170px;
+}
+
+.right-side .box .img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.right-side .box h3 {
+    margin: 5px 0px;
+}
+
+.right-side .box .price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price i {
+    margin-right: 5px;
+}
+
+.price div {
+    background-color: #BC8741;
+    padding: 5px 15px;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+
+}
+
+/* tablet - ipad  */
+@media screen and (max-width: 900px) and (min-width: 601px) {
+    header nav ul {
+        display: none;
+    }
+
+    .bi-list {
+        display: block;
+    }
+
+    .banner h1 {
+        font-size: 40px;
+    }
+
+    .banner {
+        height: 200px;
+    }
+
+    .banner input {
+        margin-top: 15px;
+        width: 300px;
+    }
+
+    .product-section {
+        flex-direction: column;
+    }
+
+    .product-section .left-side {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .product-section .left-side ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+    }
+
+    .right-side .box {
+        width: 49%;
+    }
+}
+
+/* mobile screen  */
+@media screen and (max-width: 600px) and (min-width: 0px) {
+    header nav ul {
+        display: none;
+    }
+
+    .bi-list {
+        display: block;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+    .banner {
+        height: 200px;
+    }
+
+    .banner input {
+        margin-top: 15px;
+        width: 300px;
+    }
+
+    .product-section {
+        flex-direction: column;
+    }
+
+    .product-section .left-side {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .product-section .left-side ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .right-side .box {
+        width: 100%;
+
+    }
+
+}
